@@ -61,3 +61,6 @@ __글씨를 굵게 강조__
 2. [네이버](https://www.naver.com)
 
 문서안에 [참조 링크](https://github.co) 처럼 사용가능 하다
+
+* 구글 홈페이지: <https://google.com>
+* 네이버 홈페이지: https://www.naver.com
