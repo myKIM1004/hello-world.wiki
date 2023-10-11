@@ -57,5 +57,5 @@ __글씨를 굵게 강조__
 ~~취소선처럼 통과하여 강조~~
 
 
-1. [구글](http://google/com)
-2. [네이버](www.naver.com)
+1. [구글](https://google.com)
+2. [네이버](https://www.naver.com)
